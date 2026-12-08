@@ -55,9 +55,9 @@ export default function Hero({ onOpenResume }) {
             </h1>
           </div>
 
-          {/* Exact User Introduction Text spanning strictly to the exclamation mark */}
+          {/* Hero Introduction Text */}
           <p className="text-gray-200 font-minecraft text-xs sm:text-[13px] leading-6 sm:leading-7 w-full tracking-wide drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
-            I like solving problems and building stuff. Nevertheless, I can do whatever you need, as long as I’m learning something or getting paid well enough for my time — preferably both.
+            I can build anything from a full-stack web app to event-driven microservices — covering the REST APIs, database design, caching, system architecture, and everything in between. Then I containerize, deploy, and scale it too.
           </p>
 
           {/* Don't Have Much Time? & Action Buttons */}
