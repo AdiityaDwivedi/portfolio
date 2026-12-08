@@ -19,7 +19,7 @@ export default function AboutMe() {
     },
     {
       q: "Problem solving?",
-      a: "Solved 500+ DSA problems across LeetCode, Codeforces, AlgoZenith, and GeeksforGeeks."
+      a: "Solved 600+ algorithmic problems across LeetCode (450+), Codeforces (125+), and more."
     },
     {
       q: "Why do I code?",

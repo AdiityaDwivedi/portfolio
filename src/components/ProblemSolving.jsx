@@ -1,6 +1,6 @@
 import React from 'react';
 import { sound } from '../utils/audio';
-import { ExternalLink, Terminal, Code2, Compass } from 'lucide-react';
+import { ExternalLink, Trophy, Award, Code2 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, LeetCodeIcon, CodeforcesIcon } from './Icons';
 
 export default function ProblemSolving() {
@@ -9,21 +9,21 @@ export default function ProblemSolving() {
       name: 'LeetCode',
       handle: '@adiityadwivedi',
       url: 'https://leetcode.com/u/adiityadwivedi/',
-      tag: '500+ DSA PROBLEMS',
+      tag: '450+ LEETCODE • 600+ TOTAL',
       icon: LeetCodeIcon,
       accentBorder: 'border-[#FFA116]',
       btnStyle: 'mc-btn-stone',
-      description: '500+ problems solved across LeetCode, Codeforces, AlgoZenith & GfG — Arrays, Trees, Graphs, Binary Search, and DP.'
+      description: '600+ algorithmic problems solved across LeetCode (450+), Codeforces (125+), and more — Arrays, Trees, Graphs, and DP.'
     },
     {
       name: 'Codeforces',
       handle: '@AdiityaDwivedi',
       url: 'https://codeforces.com/profile/AdiityaDwivedi',
-      tag: 'COMPETITIVE PROGRAMMING',
+      tag: '125+ PROBLEMS • CONTESTS',
       icon: CodeforcesIcon,
       accentBorder: 'border-[#1890FF]',
       btnStyle: 'mc-btn-stone',
-      description: 'Participating in timed algorithmic rounds and solving math, graph, and dynamic programming challenges in C++.'
+      description: '125+ problems solved in C++ across timed algorithmic rounds, math, graphs, and dynamic programming.'
     },
     {
       name: 'GitHub',
@@ -111,6 +111,50 @@ export default function ProblemSolving() {
               </div>
             );
           })}
+        </div>
+
+        {/* Achievements & Certifications */}
+        <div className="mt-12 pt-10 border-t-2 border-white/10">
+          <div className="text-center mb-8 space-y-2">
+            <div className="inline-flex items-center space-x-2 px-3 py-1 bg-black/80 border border-[#8C6D3F] text-[#55FF55] font-minecraft text-xs">
+              <span>ACHIEVEMENTS & CERTIFICATIONS</span>
+            </div>
+            <h3 className="font-minecraft text-xl sm:text-2xl text-white tracking-wide">
+              MILESTONES & BADGES
+            </h3>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="bg-[#262626] border-4 border-[#FFAA00] p-5 shadow-xl space-y-2">
+              <div className="flex items-center space-x-2 text-[#FFAA00] font-minecraft text-xs">
+                <Trophy className="w-4 h-4 flex-shrink-0" />
+                <span>3RD PLACE — BYTEHACK</span>
+              </div>
+              <p className="text-gray-300 text-xs font-mono leading-relaxed">
+                Secured 3rd place among competing teams by building and pitching a working software prototype under hackathon time constraints.
+              </p>
+            </div>
+
+            <div className="bg-[#262626] border-4 border-[#55FF55] p-5 shadow-xl space-y-2">
+              <div className="flex items-center space-x-2 text-[#55FF55] font-minecraft text-xs">
+                <Code2 className="w-4 h-4 flex-shrink-0" />
+                <span>600+ DSA PROBLEMS</span>
+              </div>
+              <p className="text-gray-300 text-xs font-mono leading-relaxed">
+                Solved 600+ algorithmic problems across LeetCode (450+), Codeforces (125+), and other competitive programming platforms.
+              </p>
+            </div>
+
+            <div className="bg-[#262626] border-4 border-[#4DEEEA] p-5 shadow-xl space-y-2">
+              <div className="flex items-center space-x-2 text-[#4DEEEA] font-minecraft text-xs">
+                <Award className="w-4 h-4 flex-shrink-0" />
+                <span>CERTIFICATIONS (2026)</span>
+              </div>
+              <p className="text-gray-300 text-xs font-mono leading-relaxed">
+                Java Explorer Badge (Oracle) &amp; Learning Spring Boot (Infosys Springboard).
+              </p>
+            </div>
+          </div>
         </div>
 
       </div>

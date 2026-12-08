@@ -124,8 +124,8 @@ export default function SkillsInventory() {
       rarityColor: 'text-[#FFAA00]',
       icon: '⚡',
       level: 'Proficient',
-      lore: 'Primary competitive programming language used across 500+ algorithmic problems on LeetCode and Codeforces.',
-      details: ['STL & Algorithms', '500+ DSA Problems', 'Timed Contests']
+      lore: 'Primary competitive programming language used across 600+ algorithmic problems on LeetCode and Codeforces.',
+      details: ['STL & Algorithms', '600+ DSA Problems', 'Timed Contests']
     },
     {
       name: 'JavaScript',
@@ -285,8 +285,8 @@ export default function SkillsInventory() {
       rarity: 'Legendary',
       rarityColor: 'text-[#FFAA00]',
       icon: '⚔️',
-      level: '500+ Problems',
-      lore: '500+ problems solved across LeetCode, Codeforces, AlgoZenith, and GeeksforGeeks covering Graphs, Trees, and DP.',
+      level: '600+ Problems',
+      lore: '600+ algorithmic problems solved across LeetCode (450+), Codeforces (125+), and more covering Graphs, Trees, and DP.',
       details: ['Trees & Graphs', 'Dynamic Programming', 'Binary Search & Stacks']
     },
     {

@@ -16,7 +16,7 @@ export const projectsData = [
     ],
     tags: ['SPRING BOOT', 'APACHE KAFKA', 'REDIS', 'AWS S3', 'FFMPEG', 'DOCKER', 'MYSQL / TIDB', 'RENDER'],
     thought: 'CPU-heavy video transcoding blocks HTTP threads and causes timeouts in traditional monoliths. Notified decouples upload ingestion from FFmpeg encoding over Kafka events while serving HLS playback manifests in under 10ms via Redis.',
-    githubUrl: null,
+    githubUrl: 'https://github.com/AdiityaDwivedi/notified',
     liveUrl: null,
     status: 'MICROSERVICES',
     borderAccent: 'hover:border-[#FFAA00]'

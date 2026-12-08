@@ -86,7 +86,7 @@ export default function ResumeModal({ isOpen, onClose }) {
               SUMMARY
             </h3>
             <p className="text-xs text-gray-800 leading-relaxed font-sans">
-              Computer Science undergraduate specializing in backend development and event-driven microservices using Java and Spring Boot. Experienced in designing scalable REST APIs, asynchronous processing pipelines with Apache Kafka, Redis caching, AWS S3 storage, and containerized deployments with Docker. Strong foundation in Data Structures, Algorithms (500+ problems), OOP, and DBMS.
+              Computer Science undergraduate specializing in backend development and event-driven microservices using Java and Spring Boot. Experienced in designing scalable REST APIs, asynchronous processing pipelines with Apache Kafka, Redis caching, AWS S3 storage, and containerized deployments with Docker. Strong foundation in Data Structures, Algorithms (600+ problems), OOP, and DBMS.
             </p>
           </div>
 
@@ -117,6 +117,9 @@ export default function ResumeModal({ isOpen, onClose }) {
                   <span className="font-bold text-gray-900 text-sm">
                     Notified – Event-Driven Video Streaming Microservices
                   </span>
+                  <a href="https://github.com/AdiityaDwivedi/notified" target="_blank" rel="noreferrer" className="text-blue-800 underline text-xs font-mono font-bold">
+                    GitHub
+                  </a>
                 </div>
                 <div className="text-xs text-gray-700 font-mono mb-1">
                   Stack: Spring Boot, Apache Kafka, Redis, AWS S3, FFmpeg, Docker, MySQL/TiDB, Render
@@ -176,25 +179,6 @@ export default function ResumeModal({ isOpen, onClose }) {
             </div>
           </div>
 
-          {/* Problem Solving */}
-          <div>
-            <h3 className="font-minecraft text-xs text-[#8C6D3F] uppercase border-b-2 border-[#8C6D3F]/60 pb-1 mb-2">
-              PROBLEM SOLVING
-            </h3>
-            <div className="text-xs font-sans text-gray-800 space-y-1">
-              <p><strong>Competitive Programming:</strong> Solved 500+ problems across LeetCode, Codeforces, AlgoZenith, and GeeksforGeeks.</p>
-              <p><strong>Core Topics:</strong> Arrays, Strings, Recursion, Binary Search, Linked Lists, Stacks, Queues, Trees, Graphs, and Dynamic Programming.</p>
-              <div className="space-x-3 pt-1 font-mono">
-                <a href="https://leetcode.com/u/adiityadwivedi/" target="_blank" rel="noreferrer" className="text-amber-800 underline font-bold">
-                  LeetCode Profile ➔
-                </a>
-                <a href="https://codeforces.com/profile/AdiityaDwivedi" target="_blank" rel="noreferrer" className="text-blue-800 underline font-bold">
-                  Codeforces Profile ➔
-                </a>
-              </div>
-            </div>
-          </div>
-
           {/* Education */}
           <div>
             <h3 className="font-minecraft text-xs text-[#8C6D3F] uppercase border-b-2 border-[#8C6D3F]/60 pb-1 mb-2">
@@ -209,6 +193,32 @@ export default function ResumeModal({ isOpen, onClose }) {
                 <p className="font-bold">2024 – 2028</p>
                 <p className="italic">Bihar, India</p>
               </div>
+            </div>
+          </div>
+
+          {/* Achievements & Certifications */}
+          <div>
+            <h3 className="font-minecraft text-xs text-[#8C6D3F] uppercase border-b-2 border-[#8C6D3F]/60 pb-1 mb-2">
+              ACHIEVEMENTS & CERTIFICATIONS
+            </h3>
+            <ul className="list-disc list-inside text-xs font-sans text-gray-800 space-y-1 leading-relaxed">
+              <li>
+                <strong>3rd Place – ByteHack Hackathon:</strong> Secured 3rd place among competing teams by building and pitching a working software prototype under hackathon time constraints.
+              </li>
+              <li>
+                <strong>Competitive Programming & DSA:</strong> Solved <strong>600+ algorithmic problems</strong> across LeetCode (450+), Codeforces (125+), and more.
+              </li>
+              <li>
+                <strong>Certifications:</strong> Java Explorer Badge (Oracle) | Learning Spring Boot (Infosys Springboard) – 2026.
+              </li>
+            </ul>
+            <div className="space-x-3 pt-1.5 font-mono text-xs">
+              <a href="https://leetcode.com/u/adiityadwivedi/" target="_blank" rel="noreferrer" className="text-amber-800 underline font-bold">
+                LeetCode Profile ➔
+              </a>
+              <a href="https://codeforces.com/profile/AdiityaDwivedi" target="_blank" rel="noreferrer" className="text-blue-800 underline font-bold">
+                Codeforces Profile ➔
+              </a>
             </div>
           </div>
 
